@@ -207,13 +207,20 @@ Durante o desenvolvimento foram praticados:
 
 ---
 
-# 🚀 Próximas melhorias
+# ## Status do Projeto
 
-* Adicionar evidências dos laboratórios
-* Criar ambiente Windows Server
-* Estudar Active Directory na prática
-* Criar laboratório com múltiplas VMs
-* Evoluir para automação e DevOps
+Projeto concluído com documentação dos principais conceitos de:
+
+* Windows
+* Linux
+* Windows Server
+* Active Directory
+* Virtualização
+* Containers (Docker)
+
+Laboratórios Windows foram realizados e documentados.
+
+Os laboratórios Linux e Docker poderão receber evidências adicionais em futuras atualizações do projeto.
 
 ---
 

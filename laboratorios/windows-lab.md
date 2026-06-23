@@ -316,6 +316,73 @@ Investigação:
 
 ---
 
+## Evidência — Processos
+
+Foi realizada análise dos processos em execução utilizando o Gerenciador de Tarefas do Windows.
+
+Foram observados:
+
+- Consumo de CPU
+- Consumo de memória
+- Utilização de disco
+- Atividade de rede
+
+Evidência:
+
+[processos](../evidencias/windows/processos.png)
+
+---
+
+## Evidência — Serviços
+
+Foi realizada análise dos serviços do Windows através da ferramenta services.msc.
+
+Foram observados:
+
+* Serviços em execução
+* Tipo de inicialização
+* Dependências de serviços
+
+Exemplos analisados:
+
+* Windows Update
+* DHCP Client
+* Print Spooler
+
+Evidência:
+
+[servicos](../evidencias/windows/servicos.png)
+
+---
+
+## Evidência — Comandos de Diagnóstico
+
+Foram executados comandos administrativos utilizados em suporte técnico para diagnóstico de rede e sistema operacional.
+
+Comandos executados:
+
+* ipconfig
+* ping google.com
+* tracert google.com
+* nslookup google.com
+* systeminfo
+* sfc /scannow
+
+Objetivos:
+
+* Verificar configuração de rede
+* Testar conectividade
+* Consultar DNS
+* Identificar informações do sistema
+* Verificar integridade do Windows
+
+Evidências salvas na pasta:
+
+[comandos](../evidencias/windows/comandos)
+
+---
+
+
 # Aprendizados
 
 Neste laboratório foram praticados conceitos de administração Windows, usuários, permissões, processos, serviços e diagnóstico de problemas comuns em suporte técnico.
